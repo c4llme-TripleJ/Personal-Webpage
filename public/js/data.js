@@ -1,14 +1,17 @@
 window.SITE = {
+  repo: "YOUR-USERNAME/YOUR-REPO",
+  branch: "main",
   creative: [
     { title: "Short story: the lighthouse that moved", type: "Writing", date: "2026-12-01", summary: "Sample entry. A first draft, plus notes on what I would change.", sample: true },
     { title: "Map sketch: the northern coast", type: "Drawing", date: "2026-11-24", summary: "Sample entry. A pencil map with a legend I made up.", sample: true },
     { title: "Character sheet: the ferry pilot", type: "Worldbuilding", date: "2026-11-15", summary: "Sample entry. Background, goals and one secret.", sample: true }
   ],
   games: [
-    { title: "Skyward Ferry", platform: "PC", status: "playing", rating: null, notes: "Sample entry. What I like so far and where I am stuck.", sample: true },
-    { title: "Lantern Keep", platform: "Switch", status: "finished", rating: 4, notes: "Sample entry. A short review in my own words.", sample: true },
-    { title: "Tide and Timber", platform: "PC", status: "finished", rating: 5, notes: "Sample entry. The best part, and one thing I would change.", sample: true },
-    { title: "Orbit Garden", platform: "Phone", status: "wishlist", rating: null, notes: "Sample entry. Why I want to try it.", sample: true }
+    { title: "Blackout: Revival", platform: "Roblox", status: "playing", rating: null, notes: "" },
+    { title: "BALTHAZAR", platform: "Roblox", status: "playing", rating: null, notes: "" },
+    { title: "Legends Battlegrounds", platform: "Roblox", status: "playing", rating: null, notes: "" },
+    { title: "Project Eclipse", platform: "", status: "playing", rating: null, notes: "A modding platform remade from Shadow Fight 2." },
+    { title: "Geometry Dash", platform: "", status: "playing", rating: null, notes: "" }
   ],
   subjects: [
     { id: "math", name: "Math", topic: "Quadratic equations",

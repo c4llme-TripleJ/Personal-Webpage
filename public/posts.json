@@ -1,0 +1,23 @@
+[
+ {
+  "slug": "2026-12-06-sample-story-planning",
+  "title": "Sample post: how I plan a story",
+  "section": "creative",
+  "date": "2026-12-06",
+  "summary": "This is a sample post. Delete it once you have your own."
+ },
+ {
+  "slug": "2026-12-05-sample-game-notes",
+  "title": "Sample post: notes on a game I play",
+  "section": "games",
+  "date": "2026-12-05",
+  "summary": "Sample post. Write what you like, what is hard, and tips for other players."
+ },
+ {
+  "slug": "2026-12-04-sample-quadratics",
+  "title": "Sample post: what I learned about quadratics",
+  "section": "learning",
+  "date": "2026-12-04",
+  "summary": "Sample post. A quadratic factors when two numbers multiply to c and add to b."
+ }
+]
