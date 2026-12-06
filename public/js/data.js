@@ -7,11 +7,11 @@ window.SITE = {
     { title: "Character sheet: the ferry pilot", type: "Worldbuilding", date: "2026-11-15", summary: "Sample entry. Background, goals and one secret.", sample: true }
   ],
   games: [
-    { title: "Blackout: Revival", platform: "Roblox", status: "playing", rating: null, notes: "" },
-    { title: "BALTHAZAR", platform: "Roblox", status: "playing", rating: null, notes: "" },
-    { title: "Legends Battlegrounds", platform: "Roblox", status: "playing", rating: null, notes: "" },
-    { title: "Project Eclipse", platform: "", status: "playing", rating: null, notes: "A modding platform remade from Shadow Fight 2." },
-    { title: "Geometry Dash", platform: "", status: "playing", rating: null, notes: "" }
+    { title: "Blackout: Revival", platform: "Roblox", status: "playing", rating: null, notes: "Best shooter ever played" },
+    { title: "BALTHAZAR", platform: "Roblox", status: "playing", rating: null, notes: "Fire combat game" },
+    { title: "Legends Battlegrounds", platform: "Roblox", status: "playing", rating: null, notes: "Second to The Strongest Battlegrounds" },
+    { title: "Project Eclipse", platform: "Android", status: "playing", rating: null, notes: "A modding platform remade from Shadow Fight 2." },
+    { title: "Geometry Dash", platform: "Android, PC (laptop)", status: "playing", rating: null, notes: "Frustratingly addictive" }
   ],
   subjects: [
     { id: "math", name: "Math", topic: "Discrete math - Graph theory",
