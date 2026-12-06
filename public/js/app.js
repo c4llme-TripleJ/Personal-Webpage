@@ -28,7 +28,7 @@ if (P === "subject") {
     $("#name").textContent = s.name;
     $("#topic").textContent = "Now studying: " + s.topic;
     bars($("#bars"), [s]);
-    fill("#units", s.units, u => h("li", { class: u.done ? "done" : "todo", text: u.name }));
+    fill("#units", s.units, u => h("li", { class: u.done ? "done" : u.doing ? "doing" : "todo" }, u.name, u.note ? h("span", { class: "meta", text: " - " + u.note }) : ""));
     fill("#notes", s.notes, n => h("li", { text: n }));
     fill("#mistakes", s.mistakes, m => h("li", { text: m }));
     $("#goal").textContent = s.goal;
