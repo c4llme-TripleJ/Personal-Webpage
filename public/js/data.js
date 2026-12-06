@@ -1,5 +1,5 @@
 window.SITE = {
-  repo: "c4llm-TripleJ/Personal-Webpage",
+  repo: "c4llm3-TripleJ/Personal-Webpage",
   branch: "main",
   creative: [
     { title: "Short story: the lighthouse that moved", type: "Writing", date: "2026-12-01", summary: "Sample entry. A first draft, plus notes on what I would change.", sample: true },
