@@ -15,7 +15,8 @@ a{color:var(--pen)}
 :focus-visible{outline:3px solid var(--pen);outline-offset:3px}
 .wrap{max-width:46rem;margin:0 auto;padding:0 1.25rem}
 .top{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;justify-content:space-between;align-items:baseline;padding-top:1.25rem;padding-bottom:1.25rem}
-.brand{font:800 1.4rem var(--display);color:var(--ink);text-decoration:none}
+.brand{display:inline-flex;align-items:center;gap:.6rem;font:800 1.4rem var(--display);color:var(--ink);text-decoration:none}
+.brand img{height:2rem;width:auto}
 nav a{font:600 1rem var(--display);color:var(--ink);margin-right:1.1rem;text-decoration:none;border-bottom:3px solid transparent}
 nav a:last-child{margin-right:0}
 nav a:hover,nav a[aria-current]{border-color:var(--mark)}
