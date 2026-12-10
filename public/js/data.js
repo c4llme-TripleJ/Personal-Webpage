@@ -15,7 +15,7 @@ window.SITE = {
     { title: "Geometry Dash", platform: "", status: "playing", rating: null, notes: "" }
   ],
   subjects: [
-    { id: "math", name: "Math", topic: "Discrete math - Graph theory",
+    { id: "math", name: "Math", topic: "Recurrence relations - Stopped at sequences that are similar to Fibonacci",
       units: [
         { name: "Unit 1: Logic and proof", done: true },
         { name: "Unit 2: Set theory", done: true },
@@ -23,14 +23,14 @@ window.SITE = {
         { name: "Unit 4: Mathematical induction", done: true },
         { name: "Unit 5: Combinatorics", done: true },
         { name: "Unit 6: Number theory (and Modular arithmetic)", done: true },
-        { name: "Unit 7: Graph theory", doing: true, note: "Stopped at Section 4: Trees" },
-        { name: "Unit 8: Discrete probability" },
-        { name: "Unit 9: Recurrence relations" },
+        { name: "Unit 7: Graph theory", done: true },
+        { name: "Unit 8: Discrete probability", done: true },
+        { name: "Unit 9: Recurrence relations", doing: true, note: "Stopped at sequences that are similar to Fibonacci" },
         { name: "Unit 10: Algebraic structures (and Boolean algebra)" }
       ],
-      notes: ["Sample: a tree is a connected graph with no cycles.", "Sample: a tree with n vertices has n - 1 edges."],
-      mistakes: ["Sample: mixed up a path with a walk."],
-      goal: "Sample: finish Section 4: Trees, then practice spanning-tree problems." },
+      notes: ["Sample: a recurrence relation defines each term using earlier terms.", "Sample: the Fibonacci sequence adds the previous two terms to get the next."],
+      mistakes: ["Sample: forgot to include the starting values."],
+      goal: "Sample: finish Fibonacci-like sequences, then solve five recurrences." },
     { id: "science", name: "Science", topic: "Forces and motion",
       units: [{ name: "Measurement", done: true }, { name: "Speed and velocity", done: true }, { name: "Forces", done: false }, { name: "Energy", done: false }],
       notes: ["Net force is what changes motion, not any single force."],
@@ -48,7 +48,7 @@ window.SITE = {
       goal: "Write a one-page essay from an outline." }
   ],
   log: [
-    { date: "2026-12-05", text: "Sample: started Section 4: Trees in graph theory." },
+    { date: "2026-12-05", text: "Sample: finished discrete probability and started recurrence relations." },
     { date: "2026-11-28", text: "Sample: read the chapter on factories and wrote three questions." },
     { date: "2026-11-21", text: "Sample: redid the speed and velocity problems I got wrong." }
   ]
