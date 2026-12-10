@@ -48,7 +48,7 @@ window.SITE = {
       goal: "Write a one-page essay from an outline." }
   ],
   log: [
-    { date: "2026-12-05", text: "Sample: finished discrete probability and started recurrence relations." },
+    { date: "2026-12-05", text: "Sample: finished discrete probability and started recurrence relations." }
     { date: "2026-11-28", text: "Sample: read the chapter on factories and wrote three questions." },
     { date: "2026-11-21", text: "Sample: redid the speed and velocity problems I got wrong." }
   ]
